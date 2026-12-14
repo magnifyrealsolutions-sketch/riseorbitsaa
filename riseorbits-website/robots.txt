@@ -1,0 +1,29 @@
+# Rise Orbits — AI crawlers are welcome on public pages.
+# Dashboards and auth pages stay blocked (they are demos, not public content).
+User-agent: GPTBot
+Allow: /
+User-agent: ChatGPT-User
+Allow: /
+User-agent: ClaudeBot
+Allow: /
+User-agent: anthropic-ai
+Allow: /
+User-agent: Google-Extended
+Allow: /
+User-agent: PerplexityBot
+Allow: /
+User-agent: CCBot
+Allow: /
+User-agent: *
+Allow: /
+Disallow: /admin-dashboard
+Disallow: /admin-login
+Disallow: /client-dashboard
+Disallow: /client-login
+Disallow: /login
+Disallow: /sign-up
+Disallow: /forgot-password
+Disallow: /verify-code
+Disallow: /reset-password
+Disallow: /assets/inc/
+Sitemap: https://riseorbits.com/sitemap.xml
